@@ -1,0 +1,11 @@
+Status: pending
+Rows returned: 12000
+Client timings (ms): [179.832, 79.171, 70.807, 53.328, 89.179]
+
+=== EXPLAIN ===
+[(1, 'SIMPLE', 'query_lab_orders', None, 'ALL', None, None, None, None, 95392, 10.0, 'Using where')]
+
+=== EXPLAIN ANALYZE ===
+-> Filter: (query_lab_orders.order_status = 'pending')  (cost=9643 rows=9539) (actual time=0.166..56.4 rows=12000 loops=1)
+    -> Table scan on query_lab_orders  (cost=9643 rows=95392) (actual time=0.161..42.9 rows=100000 loops=1)
+

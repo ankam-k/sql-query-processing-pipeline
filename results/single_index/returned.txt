@@ -1,0 +1,10 @@
+Status: returned
+Rows returned: 1000
+Client timings (ms): [18.02, 15.479, 15.354, 14.082, 21.989]
+
+=== EXPLAIN ===
+[(1, 'SIMPLE', 'query_lab_orders', None, 'ref', 'idx_order_status', 'idx_order_status', '122', 'const', 1000, 100.0, None)]
+
+=== EXPLAIN ANALYZE ===
+-> Index lookup on query_lab_orders using idx_order_status (order_status='returned')  (cost=350 rows=1000) (actual time=0.497..4.5 rows=1000 loops=1)
+

@@ -1,0 +1,11 @@
+Status: delivered
+Rows returned: 80000
+Client timings (ms): [643.384, 549.156, 439.832, 492.761, 410.072]
+
+=== EXPLAIN ===
+[(1, 'SIMPLE', 'query_lab_orders', None, 'ALL', None, None, None, None, 95392, 10.0, 'Using where')]
+
+=== EXPLAIN ANALYZE ===
+-> Filter: (query_lab_orders.order_status = 'delivered')  (cost=9643 rows=9539) (actual time=0.248..109 rows=80000 loops=1)
+    -> Table scan on query_lab_orders  (cost=9643 rows=95392) (actual time=0.244..67 rows=100000 loops=1)
+

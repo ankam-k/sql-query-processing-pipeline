@@ -1,0 +1,10 @@
+Status: cancelled
+Rows returned: 7000
+Client timings (ms): [92.066, 50.249, 86.652, 72.796, 60.164]
+
+=== EXPLAIN ===
+[(1, 'SIMPLE', 'query_lab_orders', None, 'ref', 'idx_order_status', 'idx_order_status', '122', 'const', 12598, 100.0, None)]
+
+=== EXPLAIN ANALYZE ===
+-> Index lookup on query_lab_orders using idx_order_status (order_status='cancelled')  (cost=1573 rows=12598) (actual time=8.57..74.1 rows=7000 loops=1)
+

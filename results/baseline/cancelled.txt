@@ -1,0 +1,11 @@
+Status: cancelled
+Rows returned: 7000
+Client timings (ms): [83.78, 105.247, 125.867, 81.138, 71.894]
+
+=== EXPLAIN ===
+[(1, 'SIMPLE', 'query_lab_orders', None, 'ALL', None, None, None, None, 95392, 10.0, 'Using where')]
+
+=== EXPLAIN ANALYZE ===
+-> Filter: (query_lab_orders.order_status = 'cancelled')  (cost=9643 rows=9539) (actual time=0.409..109 rows=7000 loops=1)
+    -> Table scan on query_lab_orders  (cost=9643 rows=95392) (actual time=0.398..82.2 rows=100000 loops=1)
+

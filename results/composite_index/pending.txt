@@ -1,0 +1,10 @@
+Status: pending
+Rows returned: 12000
+Client timings (ms): [84.797, 50.696, 73.054, 60.404, 66.781]
+
+=== EXPLAIN ===
+[(1, 'SIMPLE', 'query_lab_orders', None, 'ref', 'idx_status_customer', 'idx_status_customer', '122', 'const', 22674, 100.0, 'Using index')]
+
+=== EXPLAIN ANALYZE ===
+-> Covering index lookup on query_lab_orders using idx_status_customer (order_status='pending')  (cost=2646 rows=22674) (actual time=0.704..13.8 rows=12000 loops=1)
+
